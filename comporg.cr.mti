@@ -1,0 +1,64 @@
+C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/control.v {1 {vlog -work work -stats=none C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/control.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module control
+
+Top level modules:
+	control
+
+} {} {}} C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/alucont.v {1 {vlog -work work -stats=none C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/alucont.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module alucont
+
+Top level modules:
+	alucont
+
+} {} {}} C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/mult2_to_1_5.v {1 {vlog -work work -stats=none C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/mult2_to_1_5.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module mult2_to_1_5
+
+Top level modules:
+	mult2_to_1_5
+
+} {} {}} C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/mult2_to_1_32.v {1 {vlog -work work -stats=none C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/mult2_to_1_32.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module mult2_to_1_32
+
+Top level modules:
+	mult2_to_1_32
+
+} {} {}} C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/shift.v {1 {vlog -work work -stats=none C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/shift.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module shift
+
+Top level modules:
+	shift
+
+} {} {}} C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/signext.v {1 {vlog -work work -stats=none C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/signext.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module signext
+
+Top level modules:
+	signext
+
+} {} {}} C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/alu32.v {1 {vlog -work work -stats=none C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/alu32.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module alu32
+
+Top level modules:
+	alu32
+
+} {} {}} C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/adder.v {1 {vlog -work work -stats=none C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/adder.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module adder
+
+Top level modules:
+	adder
+
+} {} {}} C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/processor.v {1 {vlog -work work -stats=none C:/Users/Lenovo/Downloads/ozlen_pazarbasi_ilhan_yildiz_project2/processor.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module processor
+
+Top level modules:
+	processor
+
+} {} {}}
